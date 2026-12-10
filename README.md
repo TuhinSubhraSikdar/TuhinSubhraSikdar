@@ -1,47 +1,53 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tuhin%20Subhra%20Sikdar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Automation%20Engineer%20%7C%20SEO%20Analyst&descAlignY=58&descSize=16" width="100%"/>
+<!-- ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,30:101B40,60:0066FF,100:00E5FF&text=TUHIN%20SUBHRA%20SIKDAR&fontSize=42&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AUTOMATION%20%7C%20DEVELOPMENT%20%7C%20SEO&descAlignY=58&descSize=17"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Tuhin+Subhra+Sikdar+%F0%9F%91%8B;Python+%26+Django+Developer+%F0%9F%90%8D;Automation+%26+n8n+Enthusiast+%E2%9A%A1;SEO+Analyst+%26+Web+Scraping+Enthusiast+%F0%9F%94%8D;Turning+Ideas+Into+Automation+%F0%9F%9A%80" alt="Typing SVG"/>
+<!-- TYPING ANIMATION -->
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=700&color=00E5FF&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Tuhin+Subhra+Sikdar+%F0%9F%91%8B;Python+Developer+%F0%9F%90%8D;Django+%26+CMS+Developer+%F0%9F%8C%90;SEO+Analyst+%F0%9F%94%8D;Automation+Engineer+%E2%9A%A1;I+Turn+Repetitive+Tasks+Into+Automation+%F0%9F%9A%80" alt="Typing SVG"/>
+</a>
 
 <br/>
 
-<a href="https://github.com/tuhinsubhrasikdar">
-<img src="https://komarev.com/ghpvc/?username=tuhinsubhrasikdar&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=tuhinsubhrasikdar&style=for-the-badge&color=00e5ff&label=PROFILE+VISITORS"/>
 
-<a href="https://github.com/tuhinsubhrasikdar?tab=followers">
-<img src="https://img.shields.io/github/followers/tuhinsubhrasikdar?style=for-the-badge&color=blue&label=FOLLOWERS"/>
+<img src="https://img.shields.io/github/followers/tuhinsubhrasikdar?style=for-the-badge&logo=github&label=FOLLOWERS&color=blue"/>
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/tuhin-subhra-sikdar/">
+<img src="https://img.shields.io/badge/LINKEDIN-00A0DC?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://instagram.com/tuhin_subhra_sikdar">
+<img src="https://img.shields.io/badge/INSTAGRAM-E1306C?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+<a href="https://github.com/tuhinsubhrasikdar">
+<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 🖥️ SYSTEM INITIALIZED
 
-```python
-class TuhinSubhraSikdar:
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-    def __init__(self):
-        self.name = "Tuhin Subhra Sikdar"
-        self.role = [
-            "CMS Developer",
-            "SEO Analyst",
-            "Automation Enthusiast"
-        ]
+```yaml
+NAME: Tuhin Subhra Sikdar
+LOCATION: India 🇮🇳
+ROLE: Developer & Automation Enthusiast
 
-        self.languages = ["Python", "JavaScript", "PHP"]
-        self.frameworks = ["Django", "Bootstrap"]
-        self.automation = ["n8n", "Python Automation"]
-        self.interests = [
-            "Web Scraping",
-            "SERP Research",
-            "Data Analysis",
-            "Backend Development"
-        ]
+CURRENT_STATUS: Building 🚀
 
-    def current_focus(self):
-        return "Building smarter automation tools 🚀"
+SPECIALIZATION:
+  - Python Automation
+  - Django Development
+  - CMS Solutions
+  - SEO Analysis
+  - Web Scraping
+  - n8n Workflows
 
-me = TuhinSubhraSikdar()
+MISSION:
+  Automate Everything Possible!
