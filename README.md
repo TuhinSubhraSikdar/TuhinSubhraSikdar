@@ -1,80 +1,47 @@
-<h1 align="center">Hey, I'm Tuhin Subhra Sikdar 👋</h1>
+<div align="center">
 
-<h3 align="center">
-CMS Developer • SEO Analyst • Automation & Scraper 🇮🇳
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Tuhin%20Subhra%20Sikdar&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20Automation%20Engineer%20%7C%20SEO%20Analyst&descAlignY=58&descSize=16" width="100%"/>
 
-<p align="center">
-I build automation-powered web apps, scalable CMS solutions, and tools that eliminate repetitive work using
-<b>Python, Django & n8n</b>.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Tuhin+Subhra+Sikdar+%F0%9F%91%8B;Python+%26+Django+Developer+%F0%9F%90%8D;Automation+%26+n8n+Enthusiast+%E2%9A%A1;SEO+Analyst+%26+Web+Scraping+Enthusiast+%F0%9F%94%8D;Turning+Ideas+Into+Automation+%F0%9F%9A%80" alt="Typing SVG"/>
 
----
+<br/>
 
-### 🚀 Currently Working
-> **SERP Scraping** — Scraping SERP (Black & White Hatted) for research purpose
-
----
-
-### 🌱 Currently Learning
-- Python Automation
-- Data Analysis & Scraping Data
-- n8n Workflows  
-- Web Scraping Techniques  
-- Django & Backend Concepts  
-
----
-
-### 🧠 What I Do
-I’m a **tech-driven web developer** who enjoys building  
-automation-powered workflows, scalable CMS websites, Mini Scraping tools,
-and practical tools that reduce manual effort.  
-I like mixing **code + logic + automation + scraping** to solve real-world problems efficiently.
-
----
-
-### 🤝 Open to Collaborate On
-- Automation projects (n8n, Python workflows)
-- CMS & backend logic enhancements
-- Data scraping & processing tools
-
----
-
-### 💬 Ask Me About
-Python automation • n8n workflows • web scraping • CMS development • performance optimization
-
----
-
-### 🔗 Connect With Me
-<p align="left">
-<a href="https://www.linkedin.com/in/tuhin-subhra-sikdar/" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40"/>
+<a href="https://github.com/tuhinsubhrasikdar">
+<img src="https://komarev.com/ghpvc/?username=tuhinsubhrasikdar&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge"/>
 </a>
-<a href="https://instagram.com/tuhin_subhra_sikdar" target="_blank">
-<img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40"/>
+
+<a href="https://github.com/tuhinsubhrasikdar?tab=followers">
+<img src="https://img.shields.io/github/followers/tuhinsubhrasikdar?style=for-the-badge&color=blue&label=FOLLOWERS"/>
 </a>
-</p>
+
+</div>
 
 ---
 
-### 🛠 Languages & Tools
-<p align="left">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-<img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/>
-<img src="https://raw.githubusercontent.com/detain/svg-logos/master/svg/selenium-logo.svg" width="40"/>
-</p>
+## 🧑‍💻 About Me
 
----
+```python
+class TuhinSubhraSikdar:
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api?username=tuhinsubhrasikdar&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
+    def __init__(self):
+        self.name = "Tuhin Subhra Sikdar"
+        self.role = [
+            "CMS Developer",
+            "SEO Analyst",
+            "Automation Enthusiast"
+        ]
 
-<p>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tuhinsubhrasikdar&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+        self.languages = ["Python", "JavaScript", "PHP"]
+        self.frameworks = ["Django", "Bootstrap"]
+        self.automation = ["n8n", "Python Automation"]
+        self.interests = [
+            "Web Scraping",
+            "SERP Research",
+            "Data Analysis",
+            "Backend Development"
+        ]
+
+    def current_focus(self):
+        return "Building smarter automation tools 🚀"
+
+me = TuhinSubhraSikdar()
